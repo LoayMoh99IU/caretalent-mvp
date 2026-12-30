@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.site
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+tests/loops/.builds
